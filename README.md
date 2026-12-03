@@ -134,20 +134,17 @@ A curated list of the best open-source automated observability reporting softwar
 
 ## SaaS / Hosted Platforms
 
+### Sector Overview & Market Dynamics
 
+The global observability software and platforms market is estimated at **$2.9B–$3.5B** for pure-play observability tools in 2025–2026 (and **$10.5B–$11.9B** when including broader ITOM and legacy monitoring), growing at an 11%–15% CAGR, while enterprise data observability adds another **$1.5B–$3.1B**. The sector is **moderately fragmented overall but highly concentrated at the top**: a small oligopoly of enterprise leaders (Datadog, Dynatrace, Cisco/Splunk, New Relic) captures the majority of enterprise spend, while OpenTelemetry standardization and AI/GenBI tooling keep the lower and mid-tiers fragmented with specialized challengers.
 
-* [Dynatrace Report Generator & Dashboards](https://dynatrace.com) - Enterprise observability reporting engine automating scheduled PDF/CSV dashboard exports, SLA/SLO compliance scorecards, and Davis AI executive summaries.
-
-* [Grafana Cloud (Reporting & Assistant)](https://grafana.comproducts/cloud/) - Managed observability platform offering scheduled PDF/CSV dashboard reports, AI-generated panel summaries, and unified Mimir/Loki/Tempo visualization.
-
-* [Datadog Dashboards & Scheduled Reports](https://datadoghq.com) - Cloud-scale observability suite featuring real-time interactive Timeboards/Screenboards, scheduled PDF/email report delivery, SLO widgets, and Bits AI summaries.
-
-* [Splunk Cloud & Splunk Enterprise Reporting](https://splunk.com) - Enterprise log analytics and observability platform offering scheduled SPL search reports, PDF delivery, real-time dashboards, and Splunk AI Assistant.
-
-* [Google Looker & Looker Studio](https://google.com) - Enterprise BI and LookML semantic modeling platform providing governed operational dashboards, scheduled deliveries, and Gemini conversational analytics.
-
-* [Tableau (Tableau Pulse & Cloud)](https://tableau.com) - Visual analytics platform delivering personalized AI-powered metric digests (Tableau Pulse), automated trend alerts, and executive telemetry dashboards.
-
-* [Microsoft Power BI (with Copilot)](https://microsoft.com) - Enterprise cloud BI platform featuring scheduled report subscriptions, Azure Monitor/Log Analytics connectors, and Copilot narrative summaries.
-
-* [Klipfolio (Klips & PowerMetrics)](https://klipfolio.com) - Cloud BI and KPI dashboarding platform designed for tracking, visualizing, and sharing real-time operational and engineering metrics.
+| Product | Description | Pricing (Starting Tier) | Free Tier Limit | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| [Microsoft Power BI (with Copilot)](https://microsoft.com) | Enterprise cloud BI platform featuring scheduled report subscriptions, Azure Monitor/Log Analytics connectors, and Copilot narrative summaries. | **$14/user/month** (Power BI Pro, billed annually) | **Power BI Free ($0):** 1 GB dataset limit per user; local modeling only, no cloud workspace sharing without Pro. | **Microsoft** (~$3T+ market cap; part of Microsoft Cloud) |
+| [Datadog Dashboards & Scheduled Reports](https://datadoghq.com) | Cloud-scale observability suite featuring real-time interactive Timeboards/Screenboards, scheduled PDF/email report delivery, SLO widgets, and Bits AI summaries. | **$15/host/month** (Infrastructure Pro, billed annually; APM from $31/host/month) | **Infrastructure Free:** Up to **5 hosts** with core dashboards and **1-day** metric retention (14-day full-platform trial). | **~$66B–$68B** market cap (~$4.28B TTM revenue) |
+| [Splunk Cloud & Splunk Enterprise Reporting](https://splunk.com) | Enterprise log analytics and observability platform offering scheduled SPL search reports, PDF delivery, real-time dashboards, and Splunk AI Assistant. | **$15/host/month** (Splunk Observability Infrastructure, billed annually; Splunk Cloud SIEM is custom quote) | **Observability Free:** Up to **15 hosts**; Classic Splunk Free is **500 MB/day** (no auth/alerting) + 60-day enterprise trial. | **$28B** acquisition by Cisco (~$3.9B–$4.0B ARR) |
+| [Tableau (Tableau Pulse & Cloud)](https://tableau.com) | Visual analytics platform delivering personalized AI-powered metric digests (Tableau Pulse), automated trend alerts, and executive telemetry dashboards. | **$15/user/month** (Viewer, billed annually; Creator ~$75/user/month) | **No permanent private free tier:** **14-day free trial** for Tableau Cloud; Tableau Public is free for public web visualizations. | **$15.7B** acquisition by Salesforce (~$350M–$400M ARR at acquisition) |
+| [Dynatrace Report Generator & Dashboards](https://dynatrace.com) | Enterprise observability reporting engine automating scheduled PDF/CSV dashboard exports, SLA/SLO compliance scorecards, and Davis AI executive summaries. | **~$0.01/host-hour** (~$7/mo/host for Foundation & Discovery; Infrastructure ~$0.04/host-hour or ~$29/mo) | **No permanent free tier:** **15-day free trial** and public sandbox/playground environment. | **~$12.5B–$13.6B** market cap (~$2.18B TTM revenue) |
+| [Grafana Cloud (Reporting & Assistant)](https://grafana.com/products/cloud/) | Managed observability platform offering scheduled PDF/CSV dashboard reports, AI-generated panel summaries, and unified Mimir/Loki/Tempo visualization. | **$19/month** platform fee (Pro tier) + pay-as-you-go usage ($6.50/1k series, ~$0.40/GB logs) | **Permanent Free Tier:** **10,000** active metric series, **50 GB** logs, **50 GB** traces, **14-day** retention, 1 stack. | **$6B** valuation (~$400M–$600M ARR) |
+| [Google Looker & Looker Studio](https://google.com) | Enterprise BI and LookML semantic modeling platform providing governed operational dashboards, scheduled deliveries, and Gemini conversational analytics. | **$9/user/project/month** (Looker Studio Pro); Enterprise Looker starts around **$5,000/month** | **Looker Studio Free ($0):** Unlimited reports & Google connectors; Enterprise Looker offers a **90-day trial** instance. | **$2.6B** acquisition by Google Cloud |
+| [Klipfolio (Klips & PowerMetrics)](https://klipfolio.com) | Cloud BI and KPI dashboarding platform designed for tracking, visualizing, and sharing real-time operational and engineering metrics. | **$120/month** (flat-rate base plan, billed annually, unlimited users) | **No permanent free tier:** **14-day free trial** with access to standard dashboard features and connectors. | **Private** (~$14M–$15.5M est. annual revenue) |
