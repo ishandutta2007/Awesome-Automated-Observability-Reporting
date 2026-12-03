@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" rx="16" fill="url(#bgGrad)"/>
+
+  <!-- Subtle Grid -->
+  <g stroke="#334155" stroke-width="0.5" opacity="0.35">
+    <line x1="0" y1="60" x2="1200" y2="60"/>
+    <line x1="0" y1="120" x2="1200" y2="120"/>
+    <line x1="0" y1="180" x2="1200" y2="180"/>
+    <line x1="0" y1="240" x2="1200" y2="240"/>
+    <line x1="200" y1="0" x2="200" y2="300"/>
+    <line x1="400" y1="0" x2="400" y2="300"/>
+    <line x1="600" y1="0" x2="600" y2="300"/>
+    <line x1="800" y1="0" x2="800" y2="300"/>
+    <line x1="1000" y1="0" x2="1000" y2="300"/>
+  </g>
+
+  <!-- Animated Telemetry Wave (Background) -->
+  <path d="M 0 230 Q 150 180, 300 220 T 600 200 T 900 230 T 1200 190" fill="none" stroke="#38bdf8" stroke-width="2" opacity="0.25">
+    <animate attributeName="d" dur="6s" repeatCount="indefinite"
+      values="M 0 230 Q 150 180, 300 220 T 600 200 T 900 230 T 1200 190;
+              M 0 210 Q 150 240, 300 190 T 600 225 T 900 195 T 1200 220;
+              M 0 230 Q 150 180, 300 220 T 600 200 T 900 230 T 1200 190"/>
+  </path>
+
+  <!-- Animated Glowing Orbs (Background) -->
+  <circle cx="140" cy="70" r="6" fill="#38bdf8" opacity="0.6" filter="url(#glow)">
+    <animate attributeName="cy" values="70;85;70" dur="4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1060" cy="230" r="8" fill="#c084fc" opacity="0.5" filter="url(#glow)">
+    <animate attributeName="cy" values="230;210;230" dur="5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1080" cy="80" r="4" fill="#818cf8" opacity="0.7">
+    <animate attributeName="opacity" values="0.3;0.9;0.3" dur="3s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Foreground Title & Subtitle (Protected from overlapping animations) -->
+  <rect x="80" y="65" width="1040" height="170" rx="12" fill="#0f172a" fill-opacity="0.72" stroke="url(#accentGrad)" stroke-width="1.5"/>
+
+  <text x="600" y="135" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#ffffff" letter-spacing="-0.5">
+    Awesome Automated Observability Reporting
+  </text>
+
+  <text x="600" y="178" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#cbd5e1">
+    OpenTelemetry Suites • Scheduled Dashboards • SLOs • GenBI • Reports-as-Code
+  </text>
+
+  <line x1="420" y1="205" x2="780" y2="205" stroke="url(#accentGrad)" stroke-width="3" stroke-linecap="round"/>
+</svg>
